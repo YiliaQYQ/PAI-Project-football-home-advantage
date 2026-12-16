@@ -1,0 +1,209 @@
+{
+ "leagues": [
+  {
+   "fans": {
+    "n": 1026,
+    "wins": 469,
+    "draws": 237,
+    "losses": 320,
+    "rate": 0.45712,
+    "lo": 0.42663,
+    "hi": 0.4876
+   },
+   "empty": {
+    "n": 472,
+    "wins": 187,
+    "draws": 103,
+    "losses": 182,
+    "rate": 0.39619,
+    "lo": 0.35206,
+    "hi": 0.44031
+   },
+   "gap": {
+    "gap": 0.06093,
+    "lo": 0.0073,
+    "hi": 0.11456
+   },
+   "code": "en.1",
+   "name": "Premier League",
+   "role": "train"
+  },
+  {
+   "fans": {
+    "n": 815,
+    "wins": 365,
+    "draws": 198,
+    "losses": 252,
+    "rate": 0.44785,
+    "lo": 0.41371,
+    "hi": 0.48199
+   },
+   "empty": {
+    "n": 388,
+    "wins": 155,
+    "draws": 100,
+    "losses": 133,
+    "rate": 0.39948,
+    "lo": 0.35075,
+    "hi": 0.44822
+   },
+   "gap": {
+    "gap": 0.04837,
+    "lo": -0.01114,
+    "hi": 0.10787
+   },
+   "code": "de.1",
+   "name": "Bundesliga",
+   "role": "train"
+  },
+  {
+   "fans": {
+    "n": 1004,
+    "wins": 464,
+    "draws": 264,
+    "losses": 276,
+    "rate": 0.46215,
+    "lo": 0.43131,
+    "hi": 0.49299
+   },
+   "empty": {
+    "n": 490,
+    "wins": 203,
+    "draws": 139,
+    "losses": 148,
+    "rate": 0.41429,
+    "lo": 0.37067,
+    "hi": 0.4579
+   },
+   "gap": {
+    "gap": 0.04787,
+    "lo": -0.00555,
+    "hi": 0.10128
+   },
+   "code": "es.1",
+   "name": "La Liga",
+   "role": "train"
+  },
+  {
+   "fans": {
+    "n": 1004,
+    "wins": 427,
+    "draws": 248,
+    "losses": 329,
+    "rate": 0.4253,
+    "lo": 0.39472,
+    "hi": 0.45588
+   },
+   "empty": {
+    "n": 504,
+    "wins": 211,
+    "draws": 123,
+    "losses": 170,
+    "rate": 0.41865,
+    "lo": 0.37558,
+    "hi": 0.46172
+   },
+   "gap": {
+    "gap": 0.00665,
+    "lo": -0.04618,
+    "hi": 0.05947
+   },
+   "code": "it.1",
+   "name": "Serie A",
+   "role": "train"
+  },
+  {
+   "fans": {
+    "n": 1017,
+    "wins": 459,
+    "draws": 271,
+    "losses": 287,
+    "rate": 0.45133,
+    "lo": 0.42074,
+    "hi": 0.48191
+   },
+   "empty": {
+    "n": 380,
+    "wins": 142,
+    "draws": 95,
+    "losses": 143,
+    "rate": 0.37368,
+    "lo": 0.32504,
+    "hi": 0.42233
+   },
+   "gap": {
+    "gap": 0.07764,
+    "lo": 0.02018,
+    "hi": 0.1351
+   },
+   "code": "fr.1",
+   "name": "Ligue 1",
+   "role": "test"
+  }
+ ],
+ "train": {
+  "fans": {
+   "n": 3849,
+   "wins": 1725,
+   "draws": 947,
+   "losses": 1177,
+   "rate": 0.44817,
+   "lo": 0.43246,
+   "hi": 0.46388
+  },
+  "empty": {
+   "n": 1854,
+   "wins": 756,
+   "draws": 465,
+   "losses": 633,
+   "rate": 0.40777,
+   "lo": 0.3854,
+   "hi": 0.43014
+  },
+  "gap": {
+   "gap": 0.0404,
+   "lo": 0.01307,
+   "hi": 0.06774
+  }
+ },
+ "test": {
+  "fans": {
+   "n": 1017,
+   "wins": 459,
+   "draws": 271,
+   "losses": 287,
+   "rate": 0.45133,
+   "lo": 0.42074,
+   "hi": 0.48191
+  },
+  "empty": {
+   "n": 380,
+   "wins": 142,
+   "draws": 95,
+   "losses": 143,
+   "rate": 0.37368,
+   "lo": 0.32504,
+   "hi": 0.42233
+  },
+  "gap": {
+   "gap": 0.07764,
+   "lo": 0.02018,
+   "hi": 0.1351
+  }
+ },
+ "shuffle": {
+  "n": 20000,
+  "extreme": 45,
+  "p": 0.00225,
+  "observed_gap": 0.0404
+ },
+ "test_scores": {
+  "two_param": -413.52866,
+  "one_param": -414.6378,
+  "theta1": 0.44817,
+  "theta2": 0.40777,
+  "theta0": 0.43503
+ },
+ "n_total": 7100,
+ "note": "Real match results from openfootball/football.json (CC0 1.0). Counts computed by Yiqing Qu's Python analysis; nothing here is simulated."
+}

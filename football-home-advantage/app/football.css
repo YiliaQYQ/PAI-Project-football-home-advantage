@@ -1,0 +1,237 @@
+.fb-page {
+  --navy: #1f2a44;
+  --blue: #257de0;
+  --orange: #e0601c;
+  --ink: #1d2433;
+  --muted: #4a5568;
+  --line: #d5dbe5;
+  --paper: #f6f7fa;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: #ffffff;
+}
+
+.fb-hero {
+  background: var(--navy);
+  color: #ffffff;
+  padding: 56px 20px 48px;
+}
+
+.fb-hero-inner,
+.fb-section {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.fb-kicker {
+  font-size: 16px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #c9d6f0;
+  margin: 0 0 8px;
+}
+
+.fb-hero h1 {
+  font-size: 44px;
+  line-height: 1.15;
+  margin: 0 0 16px;
+}
+
+.fb-hero p {
+  font-size: 20px;
+  margin: 0;
+  color: #e7ecf7;
+}
+
+.fb-byline {
+  margin-top: 20px !important;
+  font-size: 16px !important;
+  color: #c9d6f0 !important;
+}
+
+.fb-section {
+  padding: 40px 20px 8px;
+}
+
+.fb-section h2 {
+  font-size: 28px;
+  margin: 0 0 12px;
+  color: var(--navy);
+}
+
+.fb-step {
+  display: inline-block;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--blue);
+  margin-bottom: 4px;
+}
+
+.fb-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 20px;
+  margin: 16px 0;
+}
+
+.fb-quote {
+  border-left: 5px solid var(--blue);
+  padding: 8px 16px;
+  margin: 16px 0;
+  background: #eef4fd;
+  border-radius: 0 8px 8px 0;
+}
+
+.fb-blue {
+  color: var(--blue);
+  font-weight: 700;
+}
+
+.fb-orange {
+  color: var(--orange);
+  font-weight: 700;
+}
+
+.fb-big-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 16px 0;
+}
+
+.fb-big {
+  flex: 1 1 200px;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.fb-big-num {
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.fb-big-label {
+  font-size: 16px;
+  color: var(--muted);
+}
+
+.fb-btn {
+  font: inherit;
+  font-size: 17px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 2px solid var(--navy);
+  background: var(--navy);
+  color: #ffffff;
+  cursor: pointer;
+  margin: 4px 8px 4px 0;
+}
+
+.fb-btn-ghost {
+  background: #ffffff;
+  color: var(--navy);
+}
+
+.fb-btn[aria-pressed='true'] {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #ffffff;
+}
+
+.fb-btn:focus-visible,
+.fb-range:focus-visible {
+  outline: 3px solid #f2b400;
+  outline-offset: 3px;
+}
+
+.fb-btn:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.fb-range {
+  width: 100%;
+  margin: 12px 0 4px;
+  accent-color: var(--blue);
+}
+
+.fb-range-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+  color: var(--muted);
+}
+
+.fb-scroll {
+  overflow-x: auto;
+}
+
+.fb-scroll:focus-visible {
+  outline: 3px solid #f2b400;
+  outline-offset: 3px;
+}
+
+.fb-figure {
+  min-width: 720px;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.fb-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 17px;
+  margin: 8px 0;
+}
+
+.fb-table th,
+.fb-table td {
+  text-align: left;
+  padding: 8px 6px;
+  border-bottom: 1px solid var(--line);
+}
+
+.fb-table td.fb-num,
+.fb-table th.fb-num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.fb-small {
+  font-size: 16px;
+  color: var(--muted);
+}
+
+.fb-list li {
+  margin-bottom: 6px;
+}
+
+.fb-footer {
+  max-width: 780px;
+  margin: 40px auto 0;
+  padding: 24px 20px 48px;
+  border-top: 1px solid var(--line);
+  font-size: 16px;
+  color: var(--muted);
+}
+
+.fb-footer a,
+.fb-section a {
+  color: #1a5fb4;
+}
+
+@media (max-width: 560px) {
+  .fb-hero h1 {
+    font-size: 34px;
+  }
+  .fb-big-num {
+    font-size: 32px;
+  }
+}
