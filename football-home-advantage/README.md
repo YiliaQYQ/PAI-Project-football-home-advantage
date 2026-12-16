@@ -14,3 +14,5 @@ Using 7,100 matches from five European leagues (2017-18 to 2020-21), it compares
 - `analyze.py`: the analysis that produces `football-results.json`.
 - `SOURCES.md`: where the data comes from (openfootball, CC0).
 - `AI-NOTES.md`: what I did and what the AI tool (Claude) did.
+- `writeup/`: the earlier two-page PDF writeup and its figure.
+- `slides/`: the presentation slides.
